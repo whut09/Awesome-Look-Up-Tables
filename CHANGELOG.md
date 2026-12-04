@@ -16,7 +16,7 @@ code repositories that were added, upgraded, or removed.
 
 **Code repositories added (1):** [CVC-Color/glut](https://github.com/CVC-Color/glut).
 
-**Formatting:** Paper table regrouped by year with peer-reviewed entries separated from arXiv preprints; preprints ordered by descending arXiv ID; `last updated` badge and this changelog added.
+**Formatting:** Paper table regrouped by year with peer-reviewed entries separated from arXiv preprints; preprints ordered by descending arXiv ID; an `Added` column gives the date each paper first entered the list (derived from git history); `last updated` badge and this changelog added.
 
 ## 2026-11-12
 
